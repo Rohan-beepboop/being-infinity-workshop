@@ -30,3 +30,21 @@ h1{
     background-color: rgb(169, 169, 78);
     cursor: pointer;
 }
+
+.nav{
+    text-align: center;
+    width: 100%;
+    height: 50px;
+    border-style: solid;
+    margin-bottom: 100px;
+    background-color: rgb(230, 163, 39);
+    line-height: 50px;
+
+}
+
+.nav a{
+ 
+    text-align: center;
+    text-decoration: none;
+    padding: 20px;
+}
